@@ -1,5 +1,6 @@
 abstract class Animal{
-    abstract  void walk();
+    abstract void walk();
+    
     public void eat(){
         System.out.println("Animal eats");
     }
